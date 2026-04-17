@@ -1,0 +1,36 @@
+.container {
+    height: 100vh;
+    margin: 0;
+    position: relative;
+    overflow-x: hidden;
+    background:
+        radial-gradient(
+            circle at 0% -70%,
+            rgba(100, 80, 255, 0.4),
+            transparent 70%
+        ),
+        #000;
+}
+
+.bgStar {
+    // position: absolute;
+    overflow: clip;
+    top: -6px;
+    left: -3.2rem;
+    min-width: 1600px;
+    opacity: 0.3;
+    object-fit: contain;
+}
+
+.bgLine {
+    // position: absolute;
+    top: 16rem;
+    opacity: 0.6;
+}
+
+.bgLine,
+.bgStar {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+}

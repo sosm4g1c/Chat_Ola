@@ -1,0 +1,87 @@
+@use '@styles/_mixins.module.scss' as mixins;
+@use '@styles/_variables.module.scss' as varsColor;
+
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@600&display=swap');
+
+.container {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.centerContainer {
+}
+
+.containerMenu {
+    display: flex;
+    justify-content: normal;
+    text-align: left;
+    list-style: none;
+    padding: 0;
+}
+
+.menuItem {
+    width: 100%;
+    box-sizing: border-box;
+    margin-right: 32px;
+}
+
+.menuContent {
+    text-decoration: none;
+    font-size: 16px;
+    color: #fff;
+    padding: 12px 8px;
+    font-family: 'Heebo', sans-serif;
+    font-weight: 400;
+    display: block;
+}
+
+.rightContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .searchIconWrap {
+        display: inline-block;
+        position: relative;
+        padding-right: 20px;
+        margin-right: 20px;
+    }
+    .searchIconWrap::after {
+        content: '';
+        position: absolute;
+        right: 0px;
+        top: 1px;
+        width: 1px;
+        height: 18px;
+        background: #3e3e3e;
+    }
+    img {
+        display: block;
+    }
+
+    .buttonContainer {
+        display: flex;
+        width: 68px;
+        height: 32px;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #fff;
+        border-radius: 16px;
+    }
+    .loginButton {
+        text-decoration: none;
+        color: #fff;
+        padding: 6px 16px;
+        font-family: sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    .buttonContainer:hover {
+        background-color: #fff;
+    }
+    .buttonContainer:hover .loginButton {
+        color: #000;
+    }
+}
